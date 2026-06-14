@@ -1,0 +1,79 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+server.log
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# deployment archives & logs
+*.tar.gz
+*.gz
+build.log
+
+# operational/deploy scripts (not source code)
+deploy*.py
+check_*.py
+fix_*.py
+diagnose*.py
+verify*.py
+setup_*.py
+configure_*.py
+debug_*.py
+emergency_*.py
+final_fix*.py
+force_*.py
+full_deploy.py
+manual_start.py
+nuclear_*.py
+quick_*.py
+redeploy.py
+restart_*.py
+restore_*.py
+takeover_*.py
+test_*.py
+unblock_*.py
+upload_files.py
+show_nginx_config.py
+flush_dns.bat
+test_connection.bat
+auto-deploy.sh
+deploy.sh
+deploy-to-server.bat
+deploy-windows.bat
+deploy.ps1
